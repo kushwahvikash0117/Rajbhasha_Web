@@ -67,7 +67,7 @@ export default function Home({ events, onSelectEvent }) {
         style={{ transform: `translate3d(${mousePosition.x - 3}px, ${mousePosition.y - 3}px, 0)` }}
       />
 
-      {/* मुख्य अनुभाग */}
+      {/* मुख्य अनुभाग (Hero Section) */}
       <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center w-full">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-tr from-[#D89B2B]/15 to-[#7A1F2B]/10 rounded-full blur-3xl pointer-events-none animate-pulse"></div>
 
@@ -110,6 +110,55 @@ export default function Home({ events, onSelectEvent }) {
           >
             व्हाट्सएप समूह से जुड़ें
           </a>
+        </div>
+      </section>
+
+      {/* उद्घाटन एवं समापन समारोह हाइलाइट्स (Hero के तुरंत नीचे) */}
+      <section className="pb-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Opening Ceremony */}
+          <div className="bg-[#FFFDF8]/90 backdrop-blur-md border border-[#DCCFBC] rounded-2xl p-6 shadow-sm hover:border-[#7A1F2B] hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#D89B2B] to-transparent"></div>
+            <span className="text-xs font-bold uppercase tracking-widest text-[#D89B2B] bg-[#F7F1E5] px-3 py-1 rounded-full border border-[#DCCFBC]">
+              शुभारंभ कार्यक्रम
+            </span>
+            <h3 className="text-2xl font-bold font-serif text-[#7A1F2B] mt-3 mb-2">
+              उद्घाटन समारोह (Opening Ceremony)
+            </h3>
+            <p className="text-sm text-[#756B63] mb-4">
+              हिन्दी पखवाड़ा के भव्य शुभारंभ के लिए सादर आमंत्रित हैं।
+            </p>
+            <div className="space-y-1.5 text-xs font-medium text-[#211C1A]">
+              <div className="flex items-center gap-2">
+                <span className="text-[#7A1F2B] font-bold">दिनांक:</span> 1 सितंबर (शाम 5:30 बजे से)
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#7A1F2B] font-bold">स्थान:</span> IT Conference Hall (VCH)
+              </div>
+            </div>
+          </div>
+
+          {/* Closing Ceremony */}
+          <div className="bg-[#FFFDF8]/90 backdrop-blur-md border border-[#DCCFBC] rounded-2xl p-6 shadow-sm hover:border-[#7A1F2B] hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#7A1F2B] to-transparent"></div>
+            <span className="text-xs font-bold uppercase tracking-widest text-[#7A1F2B] bg-[#F7F1E5] px-3 py-1 rounded-full border border-[#DCCFBC]">
+              समापन समारोह
+            </span>
+            <h3 className="text-2xl font-bold font-serif text-[#7A1F2B] mt-3 mb-2">
+              समापन समारोह (Closing Ceremony)
+            </h3>
+            <p className="text-sm text-[#756B63] mb-4">
+              विजेताओं की घोषणा और पखवाड़े का भव्य समापन।
+            </p>
+            <div className="space-y-1.5 text-xs font-medium text-[#211C1A]">
+              <div className="flex items-center gap-2">
+                <span className="text-[#7A1F2B] font-bold">दिनांक:</span> 30 सितंबर (शाम 5:30 बजे से)
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="text-[#7A1F2B] font-bold">स्थान:</span> IT Conference Hall (VCH)
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -337,7 +386,7 @@ export default function Home({ events, onSelectEvent }) {
               
               {/* स्लाइडर इंडिकेटर डॉट्स */}
               <div className="absolute bottom-3 right-3 z-10 flex space-x-1.5 bg-black/30 backdrop-blur-sm p-1.5 rounded-full">
-                {flattenedSliderImages.map((_, idx) => (
+                {flattenedSliderImages.path && flattenedSliderImages.map((_, idx) => (
                   <button
                     key={idx}
                     onClick={() => setCurrentImageIndex(idx)}
