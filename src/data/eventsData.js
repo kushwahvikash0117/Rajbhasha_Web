@@ -172,7 +172,7 @@ export const eventsData = [
         location: 'ऑनलाइन सबमिशन',
         status: 'पंजीकरण खुला',
         formLink: 'https://forms.gle/UVqvFk9ViD9VBk3x9',
-        formText: 'पंजीकरण फॉर्म भरें',
+        formText: 'रचना साझा करें',
         details: {
             description: 'परिक्रमा संस्थान की वार्षिक पत्रिका है, जो हर वर्ष हिन्दी पखवाड़ा के अवसर पर प्रकाशित होती है। इसमें संस्थान के विद्यार्थी, शिक्षक और कर्मचारी अपनी कविता/शायरी, निबंध, टिप्पणी, शोध लेख इत्यादि भेज कर अपना कौशल दिखाते हैं।',
             whatsappLink: 'https://chat.whatsapp.com/BzxDQIh5GFRF4XU9Uq8fwn',
