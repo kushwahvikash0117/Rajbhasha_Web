@@ -71,14 +71,14 @@ export default function Home({ events, onSelectEvent }) {
       <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center w-full">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-tr from-[#D89B2B]/15 to-[#7A1F2B]/10 rounded-full blur-3xl pointer-events-none animate-pulse"></div>
 
-        <div className="inline-block mb-4 animate-fade-in">
-          <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.2em] text-[#756B63] px-5 py-2 rounded-full border border-[#DCCFBC] bg-[#FFFDF8]/85 backdrop-blur-md shadow-sm hover:border-[#7A1F2B] hover:shadow-md transition-all duration-300">
+        <div className="inline-block mb-8 animate-fade-in font-poppins">
+          <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.1em] text-[#756B63] px-5 py-2 rounded-full border border-[#DCCFBC] bg-[#FFFDF8]/85 backdrop-blur-md shadow-sm hover:border-[#7A1F2B] hover:shadow-md transition-all duration-300">
             {siteData.committee} • {siteData.instituteShort}
           </span>
         </div>
 
         <h1 className="text-5xl sm:text-7xl md:text-8xl font-bold font-serif tracking-tight text-[#7A1F2B] mb-2 leading-none drop-shadow-sm">
-          हिन्दी पखवाड़ा <span className="text-[#D89B2B] inline-block hover:scale-105 transition-transform duration-300 cursor-default">{siteData.year}</span>
+          हिन्दी माह <span className="text-[#D89B2B] inline-block hover:scale-105 transition-transform duration-300 cursor-default">{siteData.year}</span>
         </h1>
 
         <p className="text-sm sm:text-lg font-serif italic text-[#756B63] mb-8">
@@ -92,7 +92,7 @@ export default function Home({ events, onSelectEvent }) {
         <DecorativePattern className="max-w-xs mx-auto mb-8 opacity-80 hover:opacity-100 transition-opacity" />
 
         <p className="max-w-3xl mx-auto text-base sm:text-lg text-[#211C1A] leading-relaxed mb-10 font-normal">
-          हिन्दी पखवाड़ा एनआईटी जालंधर का वार्षिक सांस्कृतिक एवं साहित्यिक उत्सव है, जो छात्र-छात्राओं में राष्ट्रभाषा के प्रेम, रचनात्मकता और संवाद कौशल को प्रोत्साहित करता है।
+          हिन्दी माह एनआईटी जालंधर का वार्षिक सांस्कृतिक एवं साहित्यिक उत्सव है, जो छात्र-छात्राओं में राष्ट्रभाषा के प्रेम, रचनात्मकता और संवाद कौशल को प्रोत्साहित करता है।
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
@@ -126,7 +126,7 @@ export default function Home({ events, onSelectEvent }) {
               उद्घाटन समारोह (Opening Ceremony)
             </h3>
             <p className="text-sm text-[#756B63] mb-4">
-              हिन्दी पखवाड़ा के भव्य शुभारंभ के लिए सादर आमंत्रित हैं।
+              हिन्दी माह के भव्य शुभारंभ के लिए सादर आमंत्रित हैं।
             </p>
             <div className="space-y-1.5 text-xs font-medium text-[#211C1A]">
               <div className="flex items-center gap-2">
@@ -148,7 +148,7 @@ export default function Home({ events, onSelectEvent }) {
               समापन समारोह (Closing Ceremony)
             </h3>
             <p className="text-sm text-[#756B63] mb-4">
-              विजेताओं की घोषणा और पखवाड़े का भव्य समापन।
+              विजेताओं की घोषणा और हिन्दी माह का भव्य समापन।
             </p>
             <div className="space-y-1.5 text-xs font-medium text-[#211C1A]">
               <div className="flex items-center gap-2">

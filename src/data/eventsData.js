@@ -8,7 +8,7 @@ export const eventsData = [
         mode: 'ऑफ़लाइन',
         location: 'साइंस ब्लॉक',
         status: 'पंजीकरण खुला',
-        formLink: 'https://forms.gle/dummy-vad-vivad',
+        formLink: 'https://forms.gle/36vzjG3R56gvzU2P8',
         formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'वाद–विवाद केवल तर्क करने की कला नहीं है, बल्कि यह विचारों को स्पष्ट रूप से प्रस्तुत करने और उन्हें दूसरों तक प्रभावी ढंग से पहुँचाने का माध्यम है। यह प्रतियोगिता प्रतिभागियों में भाषा पर पकड़, सोचने की क्षमता, आत्मविश्वास और संवाद कौशल को विकसित करने का अवसर प्रदान करती है।',
@@ -57,7 +57,7 @@ export const eventsData = [
         mode: 'ऑफ़लाइन',
         location: 'साइंस ब्लॉक',
         status: 'पंजीकरण खुला',
-        formLink: 'https://forms.gle/MU1R9JwyEFZ53BX29',
+        formLink: 'https://docs.google.com/forms/d/e/1FAIpQLSd5rI0-uPBJhmbJo7PkBDz-N5AZGikvX2ZEnYZ3-ls7RTs_zg/viewform',
         formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'सूत्रधार आपकी रचनात्मकता, कलात्मकता और भाषा कुशलता को परखने का सुनहरा मौका है। इस प्रतियोगिता में प्रतिभागियों को साथ आकर एक ऐसी टीम बनानी होगी जो लिखे एक बेहतरीन कहानी और जीत लें सूत्रधार !!',
@@ -101,8 +101,6 @@ export const eventsData = [
         location: 'इंस्टाग्राम हैंडल',
         status: 'ऑनलाइन प्रतियोगिता',
         whatsappLink: 'https://chat.whatsapp.com/FPHxjTV2dqPKchPPbOnzTV',
-        formLink: 'https://forms.gle/dummy-drishyam',
-        formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'दृश्यम एक ऑनलाइन प्रतियोगिता है, जिसमें प्रतियोगिता के दौरान राजभाषा समिति के इंस्टा हैंडल पर एक प्रश्न पोस्ट किया जाएगा। प्रश्न में दिए गए चार चित्रों के आधार पर आपको अपना उत्तर हमें भेजना होगा। अंत में सबसे अधिक बार सही उत्तर देने वाले तीन प्रतिभागियों को विजेता घोषित किया जाएगा।',
             rules: [
@@ -136,7 +134,7 @@ export const eventsData = [
         mode: 'ऑफ़लाइन',
         location: 'आईटी कॉन्फ्रेंस हॉल (VCH)',
         status: 'पंजीकरण खुला',
-        formLink: 'https://forms.gle/epzUyek4SG982NXW6',
+        formLink: 'https://forms.gle/6LPpwz9r8RCfxZY77',
         formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'महफ़िल एक ऐसा मंच है जहाँ शब्‍दों की ख़ुशबू और भावनाओं की मधुरता एक साथ मिलती है। यह केवल एक आयोजन नहीं, बल्कि संवेदनाओं का उत्सव है।',
@@ -173,11 +171,11 @@ export const eventsData = [
         mode: 'ऑनलाइन',
         location: 'ऑनलाइन सबमिशन',
         status: 'पंजीकरण खुला',
-        formLink: 'https://forms.gle/dummy-parikrama',
+        formLink: 'https://forms.gle/UVqvFk9ViD9VBk3x9',
         formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'परिक्रमा संस्थान की वार्षिक पत्रिका है, जो हर वर्ष हिन्दी पखवाड़ा के अवसर पर प्रकाशित होती है। इसमें संस्थान के विद्यार्थी, शिक्षक और कर्मचारी अपनी कविता/शायरी, निबंध, टिप्पणी, शोध लेख इत्यादि भेज कर अपना कौशल दिखाते हैं।',
-            whatsappLink: 'https://chat.whatsapp.com/GargGO3s7BhC8GKhANAOVn',
+            whatsappLink: 'https://chat.whatsapp.com/BzxDQIh5GFRF4XU9Uq8fwn',
             rules: [
                 'रचना मौलिक होनी चाहिए।'
             ],
@@ -204,7 +202,7 @@ export const eventsData = [
         mode: 'ऑफ़लाइन',
         location: 'साइंस ब्लॉक',
         status: 'पंजीकरण खुला',
-        formLink: 'https://forms.gle/dummy-dugal',
+        formLink: 'https://docs.google.com/forms/d/e/1FAIpQLSe2gdhel5_-cjYLplfbgbwNkMeTXmapGlHFjwiVi_gTNZjCNQ/viewform',
         formText: 'पंजीकरण फॉर्म भरें',
         details: {
             description: 'हर वर्ष की भाँति इस वर्ष भी राजभाषा समिति प्रस्तुत कर रही है दंगल, जो एक प्रश्नोत्तरी (Quiz) प्रतियोगिता है। इसके अंतर्गत फ़िल्मी दुनिया, खेल जगत एवं सामान्य ज्ञान से जुड़े प्रश्न पूछे जाएँगे।',
